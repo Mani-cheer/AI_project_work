@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Notes Generator</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Smart Study Notes Generator</h1>
+            <p class="subtitle">Transform your rough notes into organized, clear study material</p>
+        </header>
+
+        <main>
+            <div class="content-wrapper">
+                <!-- Input Section -->
+                <section class="input-section">
+                    <div class="section-title">
+                        <h2>📝 Your Rough Notes</h2>
+                        <p class="helper-text">Paste or type your rough notes below</p>
+                    </div>
+                    
+                    <textarea 
+                        id="notesInput" 
+                        placeholder="Enter your rough study notes here... (e.g., scattered thoughts, quick jottings, multiple concepts)"
+                        class="input-textarea"
+                    ></textarea>
+
+                    <div class="button-group">
+                        <button id="generateBtn" class="btn btn-primary">
+                            <span class="btn-icon">✨</span>
+                            Generate Study Notes
+                        </button>
+                        <button id="clearBtn" class="btn btn-secondary">Clear</button>
+                    </div>
+                </section>
+
+                <!-- Output Section -->
+                <section class="output-section">
+                    <div class="section-title">
+                        <h2>📖 Organized Study Notes</h2>
+                        <p class="helper-text">Your processed notes will appear here</p>
+                    </div>
+
+                    <!-- Loading Indicator -->
+                    <div id="loadingIndicator" class="loading-indicator hidden">
+                        <div class="spinner"></div>
+                        <p>Processing your notes...</p>
+                    </div>
+
+                    <!-- Error Message -->
+                    <div id="errorMessage" class="error-message hidden"></div>
+
+                    <!-- Output Content -->
+                    <div id="outputContent" class="output-content">
+                        <p class="placeholder-text">Generated notes will appear here...</p>
+                    </div>
+
+                    <!-- Copy Button -->
+                    <button id="copyBtn" class="btn btn-secondary hidden">
+                        <span class="btn-icon">📋</span>
+                        Copy to Clipboard
+                    </button>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Smart Study Notes Generator - Powered by Google Gemini API</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
